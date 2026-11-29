@@ -47,6 +47,7 @@ A selection of projects I have built. Visit each live demo or explore its source
 | **Minha Mangateca** | A personal manga library manager with volume tracking, a wishlist, backups and PDF reports. | [Live demo](https://minhamangateca.netlify.app/) · [Source code](https://github.com/PedroHQCoelho/minhamangateca) |
 | **Math Master** | An educational browser game with five maths mini-games, developed as my Computer Engineering graduation project. | [Live demo](https://mathmaster-game.netlify.app/) · [Source code](https://github.com/PedroHQCoelho/mathmaster) |
 | **Portfolio** | My personal website, featuring selected projects, professional experience and contact details. | [Live website](https://pedrohqcoelho.netlify.app/) · [Source code](https://github.com/PedroHQCoelho/pedrohqcoelho-portfolio) |
+| **Brasileirão XI** | An interactive football lineup builder for the Brasileirão Série A, with tactical formations, player categories, saved teams and shareable PNG cards. | [Live demo](https://brasileiraoxi.netlify.app/) · [Source code](https://github.com/PedroHQCoelho/brasileirao-xi) |
 | **Be The Hero** | A web application created during Rocketseat's OmniStack Week to connect people with NGO cases. | [Live demo](https://bethehero-pedro.netlify.app/) · [Source code](https://github.com/PedroHQCoelho/be-the-hero) |
 
 ## 📊 GitHub Overview
