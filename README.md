@@ -33,8 +33,7 @@ I build responsive web applications and intuitive interfaces, with a focus on us
 **Game Development & Other Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=lua,unity" alt="Lua and Unity" />
-  <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
+  <img src="https://skillicons.dev/icons?i=lua,unity,unreal" alt="Lua, Unity and Unreal" />
   <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React Native" />
 </p>
 
